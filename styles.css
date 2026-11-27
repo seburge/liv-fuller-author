@@ -50,5 +50,14 @@ section:has(> .book-title-row .book-title){margin-top:48px}
 .header-buy-button:focus-visible{outline:3px solid #fff;outline-offset:3px}
 @media(max-width:600px){.header-inner{padding-top:76px}.header-buy-button{top:16px;right:22px}}
 @media print{.header-buy-button{display:none}}
+.header-inner.header-with-book-actions{padding-top:120px}
+.header-book-actions{position:absolute;top:18px;right:40px;display:grid;gap:6px}
+.header-book-actions .header-buy-button{position:static}
+.header-book-site{display:block;padding:7px 10px;border:1px solid #a9c6e9;border-radius:4px;color:#fff;text-align:center;text-decoration:none;font-size:14px;font-weight:700}
+.header-book-site:hover{background:#294381}
+.header-book-site:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media(max-width:600px){.header-book-actions{top:16px;right:22px}}
+@media print{.header-book-actions{display:none}.header-inner.header-with-book-actions{padding-top:0}}
+
 
 .merch-adventure p{margin-bottom:20px}
